@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowVerse E-Commerce Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <style>
+    /* Simple inline styling (you can move this to style.css) */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(90deg, #a020f0, #ff4dd2);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #333;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #555;
+    }
+    section {
+      padding: 20px;
+      margin: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    input, textarea, button {
+      margin: 5px 0;
+      padding: 10px;
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #a020f0;
+      color: white;
+      cursor: pointer;
+      border: none;
+    }
+    button:hover {
+      background: #ff4dd2;
+    }
+    h2 {
+      color: #a020f0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌸 GlowVerse E-Commerce Portal 🌸</h1>
+    <p>Fashion • Tech • Beauty in One Universe</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#register">Register</a>
+    <a href="#login">Login</a>
+    <a href="#wishlist">Wishlist</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to GlowVerse</h2>
+    <p>Discover the future of beauty and fashion powered by technology. Explore our latest products and innovations designed just for you!</p>
+  </section>
+
+  <section id="products">
+    <h2>Products</h2>
+    <ul>
+        <center>
+        <img src="https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/makeup/face/highlighters/true-match-lumi-le-sticks-glassy/pearl-eclat-610/071249693421-t8.jpg?w=1440&hash=CABA6B6A585450D1ED2636DCCD79C1A2"  width="300" height="300" >
+      <li>GlowStick Highlighter <button onclick="addToCart('GlowStick Highlighter')">Add to Cart</button> <button onclick="addToWishlist('GlowStick Highlighter')">Wishlist</button></li>
+      <img src="https://m.media-amazon.com/images/I/71ouK-owJbL._AC_.jpg" width="300" height="300">
+      
+      <li>Smart Mirror <button onclick="addToCart('Smart Mirror')">Add to Cart</button> <button onclick="addToWishlist('Smart Mirror')">Wishlist</button></li>
+      <img src="https://img.freepik.com/premium-photo/luxurious-goldtoned-makeup-brush-set-generative-ai_656174-4699.jpg" width="300" height="300">
+      <li>AI Makeup Brush <button onclick="addToCart('AI Makeup Brush')">Add to Cart</button> <button onclick="addToWishlist('AI Makeup Brush')">Wishlist</button></li>
+      <img src="https://akm-img-a-in.tosshub.com/sites/lovesutras/images/stories/lipstik-750_081718045023.jpg" width="300" height="300">
+      <li> lipstick <button onclick="addToCart('lipstick')">Add to Cart</button> <button onclick="addToWishlist('Lipstick')">Wishlist</button></li>
+      <img src="https://m.media-amazon.com/images/I/716mRbO6uMS._SL1200_.jpg" width="300" height="300">
+      <li> Eyelinear Pencil<button onclick="addToCart('Eyelinear Pencil')">Add to Cart</button> <button onclick="addToWishlist('Eyelinear Pencil')">Wishlist</button></li>
+
+    </center>
+</ul>
+  </section>
+
+  <section id="register">
+    <h2>User Registration</h2>
+    <form onsubmit="return validateRegistrationForm()">
+      <input type="text" id="regName" placeholder="Full Name">
+      <input type="email" id="regEmail" placeholder="Email">
+      <input type="password" id="regPassword" placeholder="Password">
+      <input type="password" id="confirmPassword" placeholder="Confirm Password">
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <section id="login">
+    <h2>User Login</h2>
+    <form onsubmit="return validateLoginForm()">
+      <input type="email" id="loginEmail" placeholder="Email">
+      <input type="password" id="loginPassword" placeholder="Password">
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <section id="wishlist">
+    <h2>Wishlist & Reviews</h2>
+    <textarea id="reviewText" placeholder="Write your review..."></textarea>
+    <button onclick="submitReview()">Submit Review</button>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return submitContactForm()">
+      <input type="text" id="contactName" placeholder="Your Name">
+      <textarea id="contactMessage" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer style="text-align:center; padding:20px; background:#333; color:white;">
+    © 2025 GlowVerse | Designed by ASHIN D (Roll No: 06)
+  </footer>
+</body>
+</html>
